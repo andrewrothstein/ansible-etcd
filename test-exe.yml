@@ -1,5 +1,5 @@
 ---
-- name: Testing '{{ exe }} {{ dash_version }}'
+- name: Testing an etcd executable
   hosts: all
   tasks:
     - name: Executing '{{ exe }} {{ dash_version }}'
