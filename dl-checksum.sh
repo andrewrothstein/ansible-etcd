@@ -47,6 +47,6 @@ dl_ver() {
     dl "$ver" "$lshasum" windows amd64 zip
 }
 
-for v in "${@:-v3.7.4}"; do
+for v in "${@:-v3.7.5}"; do
     dl_ver "$v"
 done
