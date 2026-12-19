@@ -1,5 +1,5 @@
 ---
-etcd_version: v3.7.4
+etcd_version: v3.7.5
 etcd_arch_map:
   aarch64: arm64
   arm64: arm64
@@ -940,6 +940,22 @@ etcd_checksums:
     linux-s390x: sha256:05720d54bff8ad34ef120b8d8f2643ae57060a1b1a668eff7a3e270df824a9d4
     # https://github.com/etcd-io/etcd/releases/download/v3.5.36/etcd-v3.5.36-windows-amd64.zip
     windows-amd64: sha256:16cd7fbfe1ee904dd9a61d1578c5d11c9037b6a4e8a414d252b7691e77c4b531
+  # https://github.com/etcd-io/etcd/releases/download/v3.5.37/SHA256SUMS
+  v3.5.37:
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-darwin-amd64.zip
+    darwin-amd64: sha256:46d3195bfc31c119c55d86b84835865fefee29e059403bfa6defc313ffba6d01
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-darwin-arm64.zip
+    darwin-arm64: sha256:9e09a2169886701324885d35de8abb9ddfb08411bdb81b0e93a7e6cec940d780
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-linux-amd64.tar.gz
+    linux-amd64: sha256:0efac60d0d5546b1745a52856fd7d3317b1485a2b5f4abbed0f45a2d39cd8974
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-linux-arm64.tar.gz
+    linux-arm64: sha256:36cb9db788a32623dcdd2695d2f69eed46ea308907e00d37fe057710bf841aa0
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:099e99ce21bd1475f3a87b7a29bb1b1fed5c51c4b11541518e1c02625313d92d
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-linux-s390x.tar.gz
+    linux-s390x: sha256:79c8f12a023c75e3925c999f29327c8dc754d310398b44ab6131b68621229042
+    # https://github.com/etcd-io/etcd/releases/download/v3.5.37/etcd-v3.5.37-windows-amd64.zip
+    windows-amd64: sha256:5ba01cdc86b87f2c67de7a0b012e02f248fafe1983d783bfae245f931543245d
   # https://github.com/etcd-io/etcd/releases/download/v3.6.0/SHA256SUMS
   v3.6.0:
     # https://github.com/etcd-io/etcd/releases/download/v3.6.0/etcd-v3.6.0-darwin-amd64.zip
@@ -1228,6 +1244,22 @@ etcd_checksums:
     linux-s390x: sha256:6c8059b8816798a9026cc1aeb8c8ecc6389d22af43f30ecbbbd653d9ba978a9a
     # https://github.com/etcd-io/etcd/releases/download/v3.6.17/etcd-v3.6.17-windows-amd64.zip
     windows-amd64: sha256:5058585ef84ce6171d0cda77293f7c54978c4083e8cc8551d85312257e5dba17
+  # https://github.com/etcd-io/etcd/releases/download/v3.6.18/SHA256SUMS
+  v3.6.18:
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-darwin-amd64.zip
+    darwin-amd64: sha256:fb3a1b5e545ecfd713d873320a248fbbbc3e20b11a1cd43a73f5ca2fa558048b
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-darwin-arm64.zip
+    darwin-arm64: sha256:4db542ffe3a1bd09c5150d6ee21800548832b5568a0ccf810a4fe1dc9608f997
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-linux-amd64.tar.gz
+    linux-amd64: sha256:3482439e0971c6f538b477356fc86825c3a792d2a8d5e67b15550b552e35f3cb
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-linux-arm64.tar.gz
+    linux-arm64: sha256:99804bec39d07ab315e28e37c0428d6da995908d81b8a21a5cfd91b2f3a5c577
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:97f713a6ab0c8be6d5537333b005fafde945dd358051a0887317202e71fd129e
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-linux-s390x.tar.gz
+    linux-s390x: sha256:d00450204f850c97afd50978b78e266674a4790e5bbd128f84da5964a47c4143
+    # https://github.com/etcd-io/etcd/releases/download/v3.6.18/etcd-v3.6.18-windows-amd64.zip
+    windows-amd64: sha256:84533cd21a8a3902bd3e85b4b13ad16e257676ad31dba8cc16b490213e333b6d
   # https://github.com/etcd-io/etcd/releases/download/v3.7.0/SHA256SUMS
   v3.7.0:
     # https://github.com/etcd-io/etcd/releases/download/v3.7.0/etcd-v3.7.0-darwin-amd64.zip
@@ -1308,3 +1340,19 @@ etcd_checksums:
     linux-s390x: sha256:577024cae8646c025176ee3b871840268e82247f13e587fb24ecc11c105224ae
     # https://github.com/etcd-io/etcd/releases/download/v3.7.4/etcd-v3.7.4-windows-amd64.zip
     windows-amd64: sha256:25cc2d77af4fbb49a9cf0960e8c182783595172cc2da815b1aca19df127e969d
+  # https://github.com/etcd-io/etcd/releases/download/v3.7.5/SHA256SUMS
+  v3.7.5:
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-darwin-amd64.zip
+    darwin-amd64: sha256:ad1349e367ea960e42d8a13921bec96ed6295024f57a4c287a2a27a73c38495a
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-darwin-arm64.zip
+    darwin-arm64: sha256:a081a6600666139ead6de9b0bc60e05781d59735f910e48c1bd447a4e530f7e1
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-amd64.tar.gz
+    linux-amd64: sha256:c94423a71b2fd7ce4f291968ae7d7bc76194ee16b99d2d8a83001f25f64712b4
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-arm64.tar.gz
+    linux-arm64: sha256:f213bf7cad661ff125d07dae8f9453425861a214e27946eab7d71babba20b9db
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-ppc64le.tar.gz
+    linux-ppc64le: sha256:037bda0ae81dee584a65c874f4176a3566d24eb1d3468ad7c903888d559940fb
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-linux-s390x.tar.gz
+    linux-s390x: sha256:8eebdce12179928e4fd5264c2a3ae59c41da9366de10ce52459abb5fc5dd56ce
+    # https://github.com/etcd-io/etcd/releases/download/v3.7.5/etcd-v3.7.5-windows-amd64.zip
+    windows-amd64: sha256:48c4cf4a13823cef7715c13de14e1709c555476c3eb5d47944fcb942ee926b4b
